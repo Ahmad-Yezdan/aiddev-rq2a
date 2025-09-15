@@ -1,0 +1,6 @@
+agent,files_touched,total_additions,total_deletions,churn,desc_patch_sim
+Claude_Code,8.0,577.0,74.0,691.0,0.20758885103566432
+Copilot,0.0,0.0,0.0,0.0,0.0
+Cursor,4.0,201.0,40.0,271.5,0.12838237963909968
+Devin,4.0,117.5,27.0,167.0,0.15252723620433326
+OpenAI_Codex,3.0,59.0,6.0,74.0,0.11244270389787864
